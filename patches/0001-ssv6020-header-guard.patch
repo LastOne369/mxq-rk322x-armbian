@@ -1,0 +1,13 @@
+diff --git a/ssv6020/smac/hal/ssv6020/ssv6020_cfg.h b/ssv6020/smac/hal/ssv6020/ssv6020_cfg.h
+index dd45fcd..8278be8 100644
+--- a/ssv6020/smac/hal/ssv6020/ssv6020_cfg.h
++++ b/ssv6020/smac/hal/ssv6020/ssv6020_cfg.h
+@@ -14,7 +14,7 @@
+  * OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
+  */
+ 
+-#ifndef __SSV6020_CFG_H___
++#ifndef __SSV6020_CFG_H__
+ #define __SSV6020_CFG_H__
+ 
+ #include <linux/device.h>

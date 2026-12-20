@@ -1,0 +1,23 @@
+# Local and generated files stay on the test machine.
+*.log
+*.o
+*.ko
+*.bin
+*.img*
+*.xz
+*.dtb*
+*.tar*
+*.zip
+*.deb
+*.nmconnection
+*.key
+*.pem
+*.bak
+*~
+.env*
+.local/
+build/
+private/
+artifacts/
+
+.armbian.*
